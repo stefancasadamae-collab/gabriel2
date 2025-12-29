@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>ARQUIVO — GABRIEL</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #ccc;
+      font-family: "Courier New", monospace;
+      padding: 40px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      color: #ff4444;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .status {
+      text-align: center;
+      color: #777;
+      font-style: italic;
+      margin-bottom: 40px;
+    }
+
+    .poem {
+      margin: 60px auto;
+      max-width: 700px;
+      padding-left: 20px;
+      border-left: 2px solid #330000;
+      color: #aaa;
+      white-space: pre-line;
+    }
+
+    .question {
+      margin-top: 80px;
+      padding: 20px;
+      border-left: 2px solid #550000;
+    }
+
+    input {
+      background: black;
+      border: 1px solid #550000;
+      color: #ff4444;
+      padding: 10px;
+      font-family: monospace;
+      width: 320px;
+      margin-top: 10px;
+    }
+
+    button {
+      background: black;
+      border: 1px solid #550000;
+      color: #ccc;
+      padding: 10px;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    #result {
+      margin-top: 30px;
+      color: #ff7777;
+      white-space: pre-wrap;
+    }
+
+    hr {
+      border: 1px dashed #330000;
+      margin: 60px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>ARQUIVO: GABRIEL</h1>
+<div class="status">
+  FUNÇÃO: OBSERVADOR<br>
+  ESTADO: CORROMPIDO<br>
+  STATUS: ATIVO
+</div>
+
+<hr>
+
+<div class="poem">
+<strong>A Canção de Cassilda</strong>
+
+Ao longo da praia as ondas quebrando  
+Sóis no lago mergulhando  
+As sombras se alongando  
+Em Carcosa.
+
+Estranha noite de negras estrelas raiando  
+E luas estranhas pelos céus vagando  
+Mas o mais estranho e nefando  
+É a extinta Carcosa.
+
+Canções que as Híades seguem cantando  
+Ao manto em tiras do Rei se agitando  
+Inauditas e agonizando  
+Na fosca Carcosa.
+
+Canção da minha alma e voz se obliterando  
+Morra no silêncio de um pranto brando  
+Extinguindo-se e secando  
+Na perdida Carcosa.
+
+— Robert W. Chambers
+</div>
+
+<hr>
+
+<div class="question">
+  <p><strong>PERGUNTA:</strong></p>
+  <p>
+    O que não se perde com a morte de um indivíduo,<br>
+    mas se perde com a falha de um sistema?
+  </p>
+
+  <input id="answer" placeholder="resposta">
+  <button onclick="check()">ENVIAR</button>
+
+  <div id="result"></div>
+</div>
+
+<script>
+function check() {
+  const a = document.getElementById("answer").value.toLowerCase().trim();
+  const r = document.getElementById("result");
+
+  if (a === "dados") {
+    r.innerText =
+      "RESPOSTA CORRETA\n\n" +
+      "INFORMAÇÃO VALIDADA\n\n" +
+      "SENHA GERADA:\nCARCOSA\n\n" +
+      "DESTINO AUTORIZADO:\nROBÔS";
+  } else {
+    r.innerText =
+      "RESPOSTA INCORRETA\n\n" +
+      "GABRIEL CONTINUA OBSERVANDO";
+  }
+}
+</script>
+
+</body>
+</html>
